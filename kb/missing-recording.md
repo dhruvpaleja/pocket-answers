@@ -1,7 +1,7 @@
 ---
 id: missing-recording
 question: "A recording is missing or stuck after syncing"
-tags: [sync, wifi]
+tags: [sync, wifi, missing, lost, transfer, recording, upload]
 sources:
   - https://docs.heypocketai.com/docs/features/device/wifi-sync-troubleshooting
   - https://docs.heypocketai.com/docs/features/device/syncing

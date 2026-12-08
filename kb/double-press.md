@@ -1,7 +1,7 @@
 ---
 id: double-press
 question: "What does double-pressing the side button do?"
-tags: [button, battery, light]
+tags: [button, battery, light, double, click, tap, pause]
 sources:
   - https://docs.heypocketai.com/docs/getting-started/status-light
   - https://docs.heypocketai.com/docs/features/productivity/pause-recording

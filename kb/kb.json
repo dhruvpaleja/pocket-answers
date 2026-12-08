@@ -13,7 +13,10 @@
       ],
       "tags": [
         "light",
-        "recording"
+        "recording",
+        "paused",
+        "white",
+        "stopped"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/features/productivity/pause-recording",
@@ -34,7 +37,11 @@
       "tags": [
         "button",
         "battery",
-        "light"
+        "light",
+        "double",
+        "click",
+        "tap",
+        "pause"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/getting-started/status-light",
@@ -53,7 +60,11 @@
       ],
       "tags": [
         "pairing",
-        "bluetooth"
+        "bluetooth",
+        "connect",
+        "stuck",
+        "blue",
+        "setup"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/getting-started/troubleshooting",
@@ -74,7 +85,11 @@
       "tags": [
         "pairing",
         "android",
-        "iphone"
+        "iphone",
+        "connect",
+        "find",
+        "permissions",
+        "bluetooth"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/getting-started/troubleshooting",
@@ -94,7 +109,12 @@
       ],
       "tags": [
         "sync",
-        "wifi"
+        "wifi",
+        "missing",
+        "lost",
+        "transfer",
+        "recording",
+        "upload"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/features/device/wifi-sync-troubleshooting",
@@ -114,7 +134,11 @@
       "tags": [
         "battery",
         "charging",
-        "light"
+        "light",
+        "charge",
+        "dead",
+        "power",
+        "green"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/getting-started/status-light",
@@ -134,7 +158,12 @@
       ],
       "tags": [
         "transcription",
-        "account"
+        "account",
+        "transcript",
+        "summary",
+        "notes",
+        "email",
+        "login"
       ],
       "src": [
         "https://docs.heypocketai.com/docs/getting-started/troubleshooting"
@@ -151,7 +180,14 @@
       ],
       "tags": [
         "orders",
-        "warranty"
+        "warranty",
+        "refund",
+        "return",
+        "money",
+        "broken",
+        "damaged",
+        "replacement",
+        "replace"
       ],
       "src": [
         "https://heypocket.com/now#faq"

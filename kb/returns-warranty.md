@@ -1,7 +1,7 @@
 ---
 id: returns-warranty
 question: "How do returns and the warranty work?"
-tags: [orders, warranty]
+tags: [orders, warranty, refund, return, money, broken, damaged, replacement, replace]
 sources:
   - https://heypocket.com/now#faq
 ---

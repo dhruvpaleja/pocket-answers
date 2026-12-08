@@ -1,7 +1,7 @@
 ---
 id: app-cant-find
 question: "The app can't find my Pocket"
-tags: [pairing, android, iphone]
+tags: [pairing, android, iphone, connect, find, permissions, bluetooth]
 sources:
   - https://docs.heypocketai.com/docs/getting-started/troubleshooting
   - https://docs.heypocketai.com/docs/features/device/wifi-sync-troubleshooting
