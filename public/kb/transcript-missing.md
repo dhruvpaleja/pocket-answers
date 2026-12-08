@@ -1,7 +1,7 @@
 ---
 id: transcript-missing
 question: "My transcript or summary hasn't shown up"
-tags: [transcription, account]
+tags: [transcription, account, transcript, summary, notes, email, login]
 sources:
   - https://docs.heypocketai.com/docs/getting-started/troubleshooting
 ---

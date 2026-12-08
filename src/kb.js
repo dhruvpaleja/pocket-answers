@@ -14,7 +14,7 @@ export const KB = [
       "To finish: stop it from the app, or resume and then press once to stop.",
       "Don't see pause in the app? Pause needs Pocket firmware 1.8 or later. Update in Settings → Pocket Device → Firmware.",
     ],
-    tags: ["light", "recording"],
+    tags: ["light", "recording", "paused", "white", "stopped"],
     src: [`${D}/features/productivity/pause-recording`, `${D}/getting-started/status-light`],
   },
   {
@@ -28,7 +28,7 @@ export const KB = [
       "The app's home screen also shows the battery level whenever Pocket is connected.",
     ],
     open: "The docs list double-press for both pause and the battery check, and no page says which one happens when. One line on the status light page would settle it, for example: \"Not recording? Double-press shows battery. Recording? Double-press pauses.\" I'd confirm the real behaviour with the team before publishing it.",
-    tags: ["button", "battery", "light"],
+    tags: ["button", "battery", "light", "double", "click", "tap", "pause"],
     src: [`${D}/getting-started/status-light`, `${D}/features/productivity/pause-recording`],
   },
   {
@@ -41,7 +41,7 @@ export const KB = [
       "Open the app and pair again. Stay on the pairing screen until it moves on.",
       "Still stuck? Turn Bluetooth off and on, or restart the phone, then repeat.",
     ],
-    tags: ["pairing", "bluetooth"],
+    tags: ["pairing", "bluetooth", "connect", "stuck", "blue", "setup"],
     src: [`${D}/getting-started/troubleshooting`, `${D}/getting-started/pairing`],
   },
   {
@@ -55,7 +55,7 @@ export const KB = [
       "Forget any old \"Pocket\" entry in your phone's Bluetooth list, then pair from inside the Pocket app, not from phone settings.",
       "Keep the phone close, away from other Bluetooth gear, and switch Airplane Mode on and off once.",
     ],
-    tags: ["pairing", "android", "iphone"],
+    tags: ["pairing", "android", "iphone", "connect", "find", "permissions", "bluetooth"],
     src: [`${D}/getting-started/troubleshooting`, `${D}/features/device/wifi-sync-troubleshooting`],
   },
   {
@@ -69,7 +69,7 @@ export const KB = [
       "Quick Transfer stuck? Wait a minute, stop it, reopen the app, restart Pocket (hold 5 seconds, wait 10, hold again), then retry.",
       "Same file keeps failing over Wi-Fi? Sync it over Bluetooth instead.",
     ],
-    tags: ["sync", "wifi"],
+    tags: ["sync", "wifi", "missing", "lost", "transfer", "recording", "upload"],
     src: [`${D}/features/device/wifi-sync-troubleshooting`, `${D}/features/device/syncing`],
   },
   {
@@ -82,7 +82,7 @@ export const KB = [
       "Won't turn on? Use a known-good USB-C cable and plug, charge for 30 minutes, then hold the side button for 5 seconds.",
       "Uploading over Wi-Fi uses more battery than standing by, so charge after long recording days.",
     ],
-    tags: ["battery", "charging", "light"],
+    tags: ["battery", "charging", "light", "charge", "dead", "power", "green"],
     src: [`${D}/getting-started/status-light`, `${D}/getting-started/troubleshooting`, `${D}/features/device/wifi-upload`],
   },
   {
@@ -95,7 +95,7 @@ export const KB = [
       "Signed in with Apple or Google under another email? Sign out and use the email you bought Pocket with. Your plan and recordings follow that email.",
       "Still missing? Check that the recording synced (see \"A recording is missing\").",
     ],
-    tags: ["transcription", "account"],
+    tags: ["transcription", "account", "transcript", "summary", "notes", "email", "login"],
     src: [`${D}/getting-started/troubleshooting`],
   },
   {
@@ -107,7 +107,7 @@ export const KB = [
       "Arrived damaged or not working: it's covered by the 1-year warranty. Contact support and they arrange a replacement.",
       "Include your order number, your phone model, and what the light is doing.",
     ],
-    tags: ["orders", "warranty"],
+    tags: ["orders", "warranty", "refund", "return", "money", "broken", "damaged", "replacement", "replace"],
     src: ["https://heypocket.com/now#faq"],
   },
 ];

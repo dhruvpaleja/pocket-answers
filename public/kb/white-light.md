@@ -1,7 +1,7 @@
 ---
 id: white-light
 question: "Why is my Pocket showing a white light?"
-tags: [light, recording]
+tags: [light, recording, paused, white, stopped]
 sources:
   - https://docs.heypocketai.com/docs/features/productivity/pause-recording
   - https://docs.heypocketai.com/docs/getting-started/status-light

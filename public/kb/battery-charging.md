@@ -1,7 +1,7 @@
 ---
 id: battery-charging
 question: "How do I charge Pocket and check the battery?"
-tags: [battery, charging, light]
+tags: [battery, charging, light, charge, dead, power, green]
 sources:
   - https://docs.heypocketai.com/docs/getting-started/status-light
   - https://docs.heypocketai.com/docs/getting-started/troubleshooting

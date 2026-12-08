@@ -1,7 +1,7 @@
 ---
 id: stuck-solid-blue
 question: "Pairing is stuck: Pocket is solid blue but the app won't move on"
-tags: [pairing, bluetooth]
+tags: [pairing, bluetooth, connect, stuck, blue, setup]
 sources:
   - https://docs.heypocketai.com/docs/getting-started/troubleshooting
   - https://docs.heypocketai.com/docs/getting-started/pairing
