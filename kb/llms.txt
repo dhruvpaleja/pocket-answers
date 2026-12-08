@@ -1,0 +1,12 @@
+# Pocket help (sample rewrite)
+
+> Answer-first help articles for the Pocket recorder. One question per file.
+
+- [Why is my Pocket showing a white light?](./white-light.md): White means your recording is paused, not stopped. Press the side button once (or twice) and it turns amber again and keeps recording into the same file.
+- [What does double-pressing the side button do?](./double-press.md): While Pocket is recording, a double-press pauses it (white light). The status light page also lists double-press as the quick battery check (green, amber or red).
+- [Pairing is stuck: Pocket is solid blue but the app won't move on](./stuck-solid-blue.md): The app connected, but the screen didn't move on. Close the app on every phone you're signed in on, reset Pocket, then pair again and stay on the pairing screen.
+- [The app can't find my Pocket](./app-cant-find.md): Make sure Pocket is blinking blue, then give the app the phone permissions it needs. On Android that's Nearby devices and Location.
+- [A recording is missing or stuck after syncing](./missing-recording.md): If it's still on Pocket, pull it again: home screen → three-dot menu → Resync From Device → pick the recording → Resync.
+- [How do I charge Pocket and check the battery?](./battery-charging.md): Charge it with any USB-C cable. A blinking green light means it's charging and solid green means it's full.
+- [My transcript or summary hasn't shown up](./transcript-missing.md): Open the app with internet on so the recording can upload. If you signed in with a different email than the one you bought with, sign in with your purchase email.
+- [How do returns and the warranty work?](./returns-warranty.md): You can return Pocket within 30 days of delivery. It also has a one-year warranty. For either one, email hey@heypocket.com with your order number.
