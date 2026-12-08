@@ -1,0 +1,2 @@
+{ "name": "pocket-help-drift", "version": "1.0.0", "type": "module", "private": true,
+  "scripts": { "check": "node drift.mjs", "test": "node --test test/" } }

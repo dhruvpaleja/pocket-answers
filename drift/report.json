@@ -1,0 +1,166 @@
+{
+  "checked": "2026-12-08",
+  "guideArticles": 7,
+  "docsPages": 51,
+  "pairs": [
+    {
+      "slug": "learn-about-the-status-light",
+      "title": "Learn about the status light",
+      "guideUpdated": "2025-10-05",
+      "onlyInDocs": [
+        "row: solid white",
+        "line: paused: solid white. see pause and resume."
+      ],
+      "onlyInGuide": []
+    },
+    {
+      "slug": "troubleshooting",
+      "title": "Troubleshooting",
+      "guideUpdated": "2025-10-05",
+      "onlyInDocs": [
+        "line: hardware reset (device): triple-click the side button (led blinks red), immediately press and hold the side button until the red blinking stops , then release when the led returns to breathing blue .",
+        "line: keep the app open in the foreground. if a file is stuck or missing, use the home screen three-dot menu resync from device .",
+        "line: start here for the built-in docs guide: wi-fi sync troubleshooting",
+        "line: solid white: paused (see pause and resume)"
+      ],
+      "onlyInGuide": [
+        "line: hardware reset (device): triple-click the side button. the led will start blinking red . as soon as you see the red led blinking quickly, press and hold the side button. keep holding until the red blinking stops , then release when the led returns to breathing blue ."
+      ]
+    },
+    {
+      "slug": "pair-your-pocket",
+      "title": "Pairing your Pocket",
+      "guideUpdated": "2025-10-05",
+      "onlyInDocs": [
+        "heading: pairing faq",
+        "heading: what does the blinking blue light mean?",
+        "heading: what if the app does not see my pocket?",
+        "heading: what if pocket turns solid blue but the app gets stuck?",
+        "heading: which email should i use during setup?"
+      ],
+      "onlyInGuide": [
+        "heading: what to do next"
+      ]
+    },
+    {
+      "slug": "your-day-1-with-pocket",
+      "title": "Your Day 1 with Pocket",
+      "guideUpdated": "2025-10-05",
+      "onlyInDocs": [
+        "heading: 1) choose your lens (takes 10 seconds)",
+        "line: meeting for team stuff.",
+        "line: discovery call for sales or partners.",
+        "line: interview for hiring or research.",
+        "line: journaling for thinking out loud.",
+        "line: auto detect if you're not sure.",
+        "heading: 2) talk so pocket can help",
+        "line: decision: ship bug fix only.",
+        "line: action item: jamie sends the deck by friday 5pm.",
+        "line: risk: login flow breaks on android.",
+        "heading: 3) put actions on your calendar (one tap)",
+        "heading: your day one plan (real life, not theory)",
+        "heading: morning – 90 seconds of clarity",
+        "heading: first meeting – make the decision stick",
+        "heading: walking 1:1 – human, crisp",
+        "heading: sales or partner call – move it forward",
+        "heading: solo deep work – think out loud, get structure back",
+        "heading: afternoon – the two-minute sweep",
+        "heading: evening – set tomorrow in motion",
+        "heading: what you'll see (and why it matters)",
+        "line: summary you can paste anywhere without edits.",
+        "line: action items that link back to the exact moment.",
+        "line: mind map that shows the big picture at a glance.",
+        "heading: if sync faster acts up",
+        "line: iphone: settings general transfer or reset iphone reset network settings",
+        "line: android: settings system reset options reset wi-fi, mobile and bluetooth",
+        "heading: the day one rule"
+      ],
+      "onlyInGuide": [
+        "heading: how to use pocket (start to finish)",
+        "heading: step 1 — record with pocket",
+        "line: quick click once: starts recording",
+        "line: quick click again: stops recording",
+        "line: long press (5 seconds): turns pocket on/off",
+        "line: amber light = recording",
+        "line: blue light = stopped / ready",
+        "line: slider down = normal mode (default)",
+        "line: best for everyday use: conversations, meetings, personal notes",
+        "line: attach it to your phone or place it nearby and record",
+        "line: slider up = call mode",
+        "line: for phone calls",
+        "line: designed to record calls clearly without speakerphone (works best when pocket is attached to the back of your phone)",
+        "line: slide switch up (call mode)",
+        "line: start your call",
+        "line: click the main button once to start recording (amber light)",
+        "line: click again to stop (blue light)",
+        "line: slide switch down to return to normal mode",
+        "heading: step 2 — connect + sync to the pocket app",
+        "line: your recording should appear in the app automatically, and pocket will start processing it.",
+        "line: open the pocket app with pocket nearby",
+        "line: pocket will auto-connect via bluetooth",
+        "line: tap sync (top-right) to import your recordings",
+        "line: when sync finishes, pocket will automatically process + summarize everything",
+        "heading: step 3 — review your notes (summary + mind map)",
+        "line: a summary of the conversation",
+        "line: main points and important next steps",
+        "line: tap into a conversation to view it as an easy-to-understand mind map",
+        "heading: optional: faster transfers for big syncs (pocket wi-fi)",
+        "line: make sure pocket is connected in the app",
+        "line: tap uploading files",
+        "line: choose connect to pocket's wi-fi",
+        "line: let the transfer complete (faster than bluetooth)"
+      ]
+    },
+    {
+      "slug": "download-pocket-app",
+      "title": "Download the App",
+      "guideUpdated": "2025-10-05",
+      "onlyInDocs": [
+        "heading: desktop",
+        "heading: mobile",
+        "heading: optional: share your unboxing",
+        "heading: what's next"
+      ],
+      "onlyInGuide": [
+        "heading: 1) install the app",
+        "heading: 2) what's next"
+      ]
+    },
+    {
+      "slug": "join-community",
+      "title": "Join Community",
+      "guideUpdated": "2025-10-05",
+      "onlyInDocs": [
+        "heading: first post template (copy and paste)",
+        "line: need account help? email [hey@heypocket.com](mailto:hey@heypocket.com&#x29; with subject community access ."
+      ],
+      "onlyInGuide": [
+        "heading: first post template (copy paste)",
+        "line: need account help? email hey@heypocket.com with subject community access ."
+      ]
+    }
+  ],
+  "docsOnlyPages": [
+    "Record Zoom, Microsoft Teams, and Google Meet",
+    "In the Box",
+    "How to Customize Summary Templates",
+    "Pocket Pro",
+    "Ask Pocket (AI Chat)",
+    "Speaker Management",
+    "Combining Recordings",
+    "Recycle Bin and Security",
+    "Mind Maps",
+    "Tagging and Labels",
+    "Device Management",
+    "Word Dictionary",
+    "Syncing Methods",
+    "Transfer Pocket Ownership",
+    "Wi-Fi Sync Troubleshooting",
+    "Wi-Fi Upload",
+    "Calendar Hub",
+    "Pause and Resume",
+    "Recording and Summary",
+    "Action Items",
+    "Custom Templates"
+  ]
+}

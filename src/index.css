@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Inter Display"; src: url("./fonts/inter.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "PSerif"; src: url("./fonts/serif.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "JBMono"; src: url("./fonts/jb400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+@theme {
+  --font-sans: "Inter Display", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "PSerif", Georgia, serif;
+  --font-mono: "JBMono", ui-monospace, monospace;
+  --color-ink: #1d1d1f;
+  --color-ink2: #121212;
+  --color-gray: #86868b;
+  --color-gray2: #666666;
+  --color-line: #e5e5ea;
+  --color-paper: #ffffff;
+  --color-soft: #f5f5f7;
+  --color-night: #0f1113;
+  --color-blue: #0171e4;
+  --color-blue2: #005bbd;
+  --color-sierra: #6f8fa6;
+  --color-amber: #ffad1f;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); font-optical-sizing: auto; overflow-x: hidden; }
+::selection { background: #0171e433; }
+
+.kin { font-weight: 700; letter-spacing: -0.05em; line-height: 0.95; font-variation-settings: "opsz" 32; }
+.mono { font-family: var(--font-mono); letter-spacing: 0; font-variant-ligatures: none; }
+
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 4px; padding: .8rem 1.15rem; font-weight: 600; font-size: 15px; transition: transform .2s, background .2s, color .2s, border-color .2s; }
+.btn:hover { transform: translateY(-1px); }
+
+/* Pocket device: Sierra Blue aluminium */
+.alu { background: linear-gradient(155deg, #93aec2 0%, #6f8fa6 38%, #5b7a91 70%, #7e9cb2 100%); box-shadow: inset 0 1px 0 #ffffff55, inset 0 -2px 6px #00000033, 0 30px 60px -20px #000000aa; }
+.led { transition: background-color .35s, box-shadow .35s, opacity .35s; }
+@keyframes blink { 0%, 100% { opacity: 1 } 50% { opacity: .15 } }
+.led-blink { animation: blink 1.4s ease-in-out infinite; }
+.led-fast { animation: blink .45s ease-in-out infinite; }
+
+@keyframes marq { to { transform: translateX(-50%); } }
+.marq { animation: marq 60s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #1d1d1f33 transparent; }
+.md h1 { font-weight: 700; font-size: 1.35rem; letter-spacing: -0.03em; margin-bottom: .6rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marq, .led-blink, .led-fast { animation: none; }
+}
